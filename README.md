@@ -1,4 +1,4 @@
-#GPT from Scratch with PyTorch
+# GPT from Scratch with PyTorch
 
 This repository contains an implementation of a **Generative Pre-trained Transformer (GPT)** Large Language Model, built from scratch using **Python** and **PyTorch**. 
 
